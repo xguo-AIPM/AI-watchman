@@ -1,0 +1,45 @@
+[
+  {
+    "camera_id": "kitchen_entrance_01",
+    "camera_name": "后厨 01 号摄像头",
+    "location": "后厨入口",
+    "roi_name": "门口/通道 ROI",
+    "supported_events": [
+      "unauthorized_entry",
+      "missing_cap_or_mask",
+      "obstruction_or_low_confidence"
+    ],
+    "sample_assets": [
+      "assets/samples/kitchen_entrance/entrance.jpg",
+      "assets/samples/kitchen_entrance/figure_entrance2.jpeg",
+      "assets/samples/kitchen_entrance/figure_entrance1.jpeg"
+    ]
+  },
+  {
+    "camera_id": "prep_counter_02",
+    "camera_name": "后厨 02 号摄像头",
+    "location": "操作台",
+    "roi_name": "切配台/备餐区 ROI",
+    "supported_events": [
+      "missing_cap_or_mask",
+      "messy_countertop",
+      "obstruction_or_low_confidence"
+    ],
+    "sample_assets": [
+      "assets/samples/prep_counter/counter1.jpg"
+    ]
+  },
+  {
+    "camera_id": "stove_fire_03",
+    "camera_name": "后厨 03 号摄像头",
+    "location": "明火/灶台",
+    "roi_name": "灶台 ROI",
+    "supported_events": [
+      "open_flame_unattended",
+      "obstruction_or_low_confidence"
+    ],
+    "sample_assets": [
+      "assets/samples/stove_fire/fire1.jpg"
+    ]
+  }
+]

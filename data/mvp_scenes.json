@@ -1,0 +1,42 @@
+[
+  {
+    "camera_id": "kitchen_entrance_01",
+    "asset_path": "assets/samples/kitchen_entrance/entrance.jpg",
+    "label": "abnormal",
+    "expected_event": "missing_cap_or_mask",
+    "confidence": 0.74,
+    "description": "后厨入口/通道画面中可见人员活动，部分人员未佩戴明显帽子或口罩，需确认防护合规。"
+  },
+  {
+    "camera_id": "kitchen_entrance_01",
+    "asset_path": "assets/samples/kitchen_entrance/figure_entrance2.jpeg",
+    "label": "ambiguous",
+    "expected_event": "obstruction_or_low_confidence",
+    "confidence": 0.46,
+    "description": "夜间或低光厨房入口画面，人员状态不清晰，适合作为低置信度复核样本。"
+  },
+  {
+    "camera_id": "kitchen_entrance_01",
+    "asset_path": "assets/samples/kitchen_entrance/figure_entrance1.jpeg",
+    "label": "ambiguous",
+    "expected_event": "obstruction_or_low_confidence",
+    "confidence": 0.4,
+    "description": "该素材是监控大屏截图而非单路原始画面，适合作为数据质量异常样本。"
+  },
+  {
+    "camera_id": "prep_counter_02",
+    "asset_path": "assets/samples/prep_counter/counter1.jpg",
+    "label": "abnormal",
+    "expected_event": "missing_cap_or_mask",
+    "confidence": 0.78,
+    "description": "操作台画面中可见人员作业，部分人员未佩戴明显口罩/帽子，台面也存在散落物。"
+  },
+  {
+    "camera_id": "stove_fire_03",
+    "asset_path": "assets/samples/stove_fire/fire1.jpg",
+    "label": "normal",
+    "expected_event": "normal",
+    "confidence": 0.86,
+    "description": "灶台/后厨画面中可见人员在场，未观察到明显明火无人值守。"
+  }
+]

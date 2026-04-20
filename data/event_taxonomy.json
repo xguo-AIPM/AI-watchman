@@ -1,0 +1,38 @@
+[
+  {
+    "event_type": "normal",
+    "name": "未发现高风险异常",
+    "default_risk": "normal",
+    "sop": "继续保持常规巡检。"
+  },
+  {
+    "event_type": "unauthorized_entry",
+    "name": "非工作人员进入",
+    "default_risk": "medium",
+    "sop": "通知值班主管现场确认入口人员身份。"
+  },
+  {
+    "event_type": "missing_cap_or_mask",
+    "name": "未戴帽/口罩",
+    "default_risk": "medium",
+    "sop": "提醒现场人员立即整改，并记录本次巡检。"
+  },
+  {
+    "event_type": "open_flame_unattended",
+    "name": "明火区疑似无人值守",
+    "default_risk": "high",
+    "sop": "请值班主管 2 分钟内确认现场。"
+  },
+  {
+    "event_type": "messy_countertop",
+    "name": "操作台台面杂乱",
+    "default_risk": "low",
+    "sop": "纳入今日巡检摘要，提醒现场清理。"
+  },
+  {
+    "event_type": "obstruction_or_low_confidence",
+    "name": "遮挡/低置信度",
+    "default_risk": "low",
+    "sop": "建议人工复核，不触发高危告警。"
+  }
+]

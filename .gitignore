@@ -1,0 +1,32 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.log
+.DS_Store
+
+# Local secrets and runtime configuration.
+.env
+.env.*
+!.env.example
+
+# Runtime logs may contain Feishu chat/user/message IDs and callback payloads.
+data/logs/
+
+# Local model weights and private frame data should not be committed.
+models/
+assets/private/
+assets/samples/**/*.jpg
+assets/samples/**/*.jpeg
+assets/samples/**/*.png
+assets/samples/**/*.webp
+
+# Local working notes for agent sessions.
+AGENTS.md
+docs/我的推进进度.txt
+docs/private/
+
+!assets/samples/**/.gitkeep
+!assets/samples/README.md
