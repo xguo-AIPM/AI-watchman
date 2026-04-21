@@ -26,6 +26,11 @@ assets/samples/**/*.webp
 # Local working notes for agent sessions.
 AGENTS.md
 docs/我的推进进度.txt
+docs/FEISHU_INTEGRATION_REVIEW.md
+docs/MVP准备清单.md
+docs/RESUME_AI_WATCHMAN.md
+docs/Project.md
+docs/GITHUB_PUBLISHING.md
 docs/private/
 
 !assets/samples/**/.gitkeep
